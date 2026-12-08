@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdulseo143.github.io/seo-free-inspector/sitemap.xml
