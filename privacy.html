@@ -39,7 +39,7 @@
 <h2 id="data">2. Data the extension handles</h2>
 <p>The extension stores the following information <strong>only in your browser</strong>, using Chrome's local extension storage (<code>chrome.storage.local</code>). It is never sent to us, and we cannot see it.</p>
 <table><thead><tr><th>Data</th><th>Details</th></tr></thead><tbody><tr><td>Settings</td><td>Your preferred Amazon domain for research links.</td></tr><tr><td>Focus keywords</td><td>The keyword you type for a page, saved against that page&#x27;s address so it&#x27;s there next time.</td></tr><tr><td>Page data during an audit</td><td>Page content and site files are processed in memory to build the report, and are discarded when you close the panel. A short-lived cache keeps data for the last few sites for up to 5 minutes.</td></tr></tbody></table>
-<p>The extension reads the content of the web page you are viewing only when you open its side panel or press one of its buttons, and only to provide its features. It does not record your browsing history, keystrokes, form entries, passwords, payment details or messages.</p>
+<p>The extension reads the content of the web page you are viewing when you open its side panel or press one of its buttons. While the side panel is open, it also scans the page in the tab you switch to, so the report matches the page in front of you. It does this only to provide its features. It does not record your browsing history, keystrokes, form entries, passwords, payment details or messages.</p>
 <p>We do not collect personally identifiable information, health, financial, authentication or location data.</p>
 
 <h2 id="network">3. Network requests</h2>
@@ -59,11 +59,11 @@
 <p>The use of information received from Google APIs and Chrome will adhere to the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" rel="noopener">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. Data is used only to provide and improve the extension's single purpose, as described on our <a href="index.html">home page</a>, and is never read by humans.</p>
 
 <h2 id="control">7. Your choices, retention and deletion</h2>
-<p>Data is kept in your browser until you delete it. Remove the extension from Chrome, or clear its stored data from <code>chrome://extensions</code>. Uninstalling removes everything the extension stored.</p>
+<p>Data is kept in your browser until you delete it. To delete it, remove the extension from Chrome. Uninstalling removes everything the extension stored.</p>
 <p>Exported reports (Markdown, JSON or CSV) are created on your device and are saved only where you choose.</p>
 
 <h2 id="security">8. Security</h2>
-<p>Because your data never leaves your browser, there is no central database to be breached. It is protected by your device and Chrome profile. Keep your device and Chrome up to date, and keep any backup files you export in a safe place.</p>
+<p>Your saved data is stored in your browser, not on a server run by us, so we hold no central database that could be breached. The only data sent from your browser is what is needed for the requests and links described in section 3. It is protected by your device and Chrome profile. Keep your device and Chrome up to date, and keep any backup files you export in a safe place.</p>
 
 <h2 id="children">9. Children</h2>
 <p>The extension is not directed at children under 13 (or the minimum age in your country), and we do not knowingly collect data from children.</p>
